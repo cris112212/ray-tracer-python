@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+*.ppm
+*.png
+*.jpg
